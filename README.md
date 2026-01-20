@@ -1,10 +1,13 @@
 # docstring-api-inside
 how to write a doc string on inside a api
+
+
+
+
  """
     Weekly Attendance Summary for Parents (WhatsApp Notification)
     This endpoint generates a weekly attendance report for all students
     and optionally sends it to their parents via WhatsApp.
-
     The report covers the current week (Monday to Sunday).
 
     Parameters:
